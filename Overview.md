@@ -1,3 +1,4 @@
+## What is Auto API Updater
 Auto API Updater allows the user to input:
 * API Version
 * Location Of Plugins Folder
